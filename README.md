@@ -1,4 +1,4 @@
-# 0xShadow-ai — Projects
+# Air Umbrella and Ambu Project
 
 Open-source projects by a B.E. ECE student working on cybersecurity, hardware-AI, and emergency-response systems.
 
