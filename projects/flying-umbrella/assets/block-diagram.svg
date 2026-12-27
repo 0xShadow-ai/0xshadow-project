@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" font-family="sans-serif">
+<rect width="980" height="560" fill="#ffffff"/>
+<text x="490" y="36" text-anchor="middle" font-size="24" font-weight="bold">Flying Umbrella — Block Diagram</text>
+<g font-size="15" text-anchor="middle">
+<rect x="40" y="80" width="200" height="70" rx="10" fill="#fff3cd" stroke="#333"/><text x="140" y="110">ToF depth camera</text><text x="140" y="132">head tracking</text>
+<rect x="40" y="190" width="200" height="70" rx="10" fill="#fff3cd" stroke="#333"/><text x="140" y="220">GPS + compass</text><text x="140" y="242">wind / rain sensors</text>
+<rect x="40" y="300" width="200" height="70" rx="10" fill="#f8d7da" stroke="#333"/><text x="140" y="330">Operator radio</text><text x="140" y="352">kill switch / override</text>
+<rect x="330" y="80" width="240" height="90" rx="10" fill="#e8f0fe" stroke="#333"/><text x="450" y="115">Companion computer</text><text x="450" y="137">tracking + follow + safety</text>
+<rect x="330" y="230" width="240" height="90" rx="10" fill="#e8f0fe" stroke="#333"/><text x="450" y="265">Flight controller</text><text x="450" y="287">Pixhawk class, IMU/baro</text>
+<rect x="330" y="380" width="240" height="70" rx="10" fill="#eeeeee" stroke="#333"/><text x="450" y="410">LiPo battery + PDB</text><text x="450" y="432">battery monitor</text>
+<rect x="680" y="140" width="260" height="90" rx="10" fill="#d3e8d2" stroke="#333"/><text x="810" y="175">ESCs + 4 motors</text><text x="810" y="197">caged propellers</text>
+<rect x="680" y="300" width="260" height="90" rx="10" fill="#d3e8d2" stroke="#333"/><text x="810" y="335">Canopy 90-110 cm</text><text x="810" y="357">folding arms, waterproof</text>
+<path d="M240 115 H330 M240 225 H330 M240 335 H330" stroke="#333" fill="none"/>
+<path d="M450 170 V230" stroke="#333"/><text x="520" y="205">setpoints</text>
+<path d="M570 275 H680 M810 230 V300" stroke="#333" fill="none"/>
+<path d="M450 380 V320" stroke="#333"/>
+</g></svg>

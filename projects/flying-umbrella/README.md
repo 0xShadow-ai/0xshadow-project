@@ -27,3 +27,7 @@ using depth sensing + onboard compute, so hands stay free in rain or sun.
 
 ## Maintainer
 Primary maintainer: @testingxbug-ai
+
+## Diagrams & startup plan
+- [Flowcharts](docs/flowchart.md) · [Block diagram](docs/block-diagram.md) · [Startup plan](docs/startup-plan.md)
+- SVG: [flowchart](assets/flowchart.svg) · [block diagram](assets/block-diagram.svg)

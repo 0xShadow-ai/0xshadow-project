@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="sans-serif">
+<rect width="900" height="620" fill="#ffffff"/>
+<text x="450" y="36" text-anchor="middle" font-size="24" font-weight="bold">Flying Umbrella — User + Safety Flow</text>
+<g font-size="15" text-anchor="middle">
+<rect x="300" y="60" width="300" height="48" rx="10" fill="#e8f0fe" stroke="#333"/><text x="450" y="89">Start + pre-flight checks</text>
+<path d="M450 108 V140" stroke="#333" marker-end="url(#a)"/>
+<polygon points="450,140 590,185 450,230 310,185" fill="#fff3cd" stroke="#333"/><text x="450" y="180">Checks pass?</text><text x="450" y="200">battery/wind/cage</text>
+<path d="M590 185 H740 V230" fill="none" stroke="#c00"/><text x="700" y="175" fill="#c00">No: stay grounded</text>
+<path d="M450 230 V262" stroke="#333"/><text x="475" y="250" fill="#080">Yes</text>
+<rect x="300" y="262" width="300" height="48" rx="10" fill="#e8f0fe" stroke="#333"/><text x="450" y="291">Take off beside user, climb ~2.2 m</text>
+<path d="M450 310 V342" stroke="#333"/>
+<rect x="300" y="342" width="300" height="48" rx="10" fill="#d3e8d2" stroke="#333"/><text x="450" y="371">FOLLOW: depth tracking centred</text>
+<path d="M300 366 H150 V430 H300" fill="none" stroke="#333"/><text x="150" y="350">fault / low batt / wind</text>
+<rect x="300" y="430" width="300" height="48" rx="10" fill="#f8d7da" stroke="#333"/><text x="450" y="459">LAND BESIDE user, disarm</text>
+<path d="M450 478 V510" stroke="#333"/>
+<rect x="300" y="510" width="300" height="48" rx="10" fill="#eeeeee" stroke="#333"/><text x="450" y="539">Session summary + log review</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#333"/></marker></defs>
+</svg>
