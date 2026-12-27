@@ -31,3 +31,8 @@ Life-insurance concept for single-income families: Dependent Map, salary-not-lum
 
 ## Startup / research direction
 Hardware-AI emergency-response startup research: road-safety systems, drone medical response, offline LoRa networks, and AI applications with human-in-the-loop safety boundaries. Contributions welcome via issues/PRs in `projects/ambuclear`.
+
+### Flying Umbrella — Startup Research
+Hands-free rain/sun shade drone that follows the user. Starting research: existing prototypes/patents, India DGCA rules, BOM, safety, niches, 90-day MVP plan. No hardware built yet.
+- Docs: [`projects/flying-umbrella`](projects/flying-umbrella)
+- Status: research stage, 27 Dec 2026
