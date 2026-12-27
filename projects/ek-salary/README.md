@@ -15,4 +15,4 @@ Life-insurance product concept for Indian families dependent on one income.
 - Not a winner announcement. Round 2 only if shortlisted.
 
 ## Maintainer
-Primary maintainer: @testingxbug-ai
+Primary maintainer: @0xShadow-ai

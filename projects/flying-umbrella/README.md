@@ -24,7 +24,7 @@ using depth sensing + onboard compute, so hands stay free in rain or sun.
 - Next step: indoor scale prototype + safety cage + follow-me tag test.
 
 ## Maintainer
-Primary maintainer: @testingxbug-ai
+Primary maintainer: @0xShadow-ai
 
 ## Diagrams & startup plan
 - [Flowcharts](docs/flowchart.md) · [Block diagram](docs/block-diagram.md) · [Startup plan](docs/startup-plan.md)

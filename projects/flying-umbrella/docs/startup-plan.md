@@ -64,4 +64,4 @@ India service-first shade drone for events/film/golf with safety cage and
 regional-language voice control — not a generic consumer gadget.
 
 ## Maintainer
-Primary maintainer: @testingxbug-ai
+Primary maintainer: @0xShadow-ai

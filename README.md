@@ -1,4 +1,4 @@
-# hacxker-ai — Projects
+# 0xShadow-ai — Projects
 
 Open-source projects by a B.E. ECE student working on cybersecurity, hardware-AI, and emergency-response systems.
 
@@ -17,7 +17,7 @@ Road-safety emergency response simulation: crash trigger launches a doctor-guide
 - AI applications research
 
 ## Maintainer
-Primary maintainer: @testingxbug-ai
+Primary maintainer: @0xShadow-ai
 
 ### Ek Salary
 Life-insurance concept for single-income families: Dependent Map, salary-not-lump-sum, No Mis-Sell Receipt, Claim-Ready Nominee Pass, Never-Lapse Wallet.
