@@ -6,7 +6,7 @@ Rules summary is not legal advice; check DGCA/eGCA before any flight.
 
 ## 1. What exists already
 
-### I Build Stuff flying umbrella (the reel)
+### Flying umbrella concept
 - Inspiration: public flying-umbrella drone demos. Mechanical engineering
   background (MIT per Instagram bio).
 - 2024 v1: remote-controlled drone umbrella. Jan 2026 v2 "Flying Umbrella
@@ -135,10 +135,10 @@ Prototype target: micro category, <2 kg all-up, canopy ~90–110 cm.
 - Patent FTO (US tracking-unit patent; others above).
 - Unit economics vs ₹500 umbrella; support/repair burden.
 - Noise and social acceptance in crowds.
-- Copying the viral design instead of building a defensible niche product.
+- Building a defensible niche product instead of a generic gadget.
 
 ## Sources
-- Popular Science, I Build Stuff flying umbrella:
+- Popular Science, flying umbrella coverage:
   https://www.popsci.com/diy/drone-umbrella/
 - Gadget Review, flying umbrella build details:
   https://www.gadgetreview.com/canadian-engineer-builds-a-drone-powered-umbrella-that-follows-you-in-the-rain-it-actually-keeps-you-dry

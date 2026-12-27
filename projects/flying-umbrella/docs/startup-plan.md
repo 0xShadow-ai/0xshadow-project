@@ -8,8 +8,7 @@ Block diagram: [`block-diagram.md`](block-diagram.md)
 ## Problem
 Hands-free shade in rain/sun. A normal umbrella occupies a hand, fails in
 wind, and does not help golfers, film crews, event guests, outdoor workers,
-or wheelchair users. Viral demos (I Build Stuff flying umbrella, ~185k
-likes on the reel) prove desire, not a business.
+or wheelchair users. Public demos prove desire, not a business.
 
 ## Wedge / niche (service first, not consumer gadget)
 1. **Events / film / VIP shade service** — trained operator, controlled
@@ -62,7 +61,7 @@ any public flight; controlled/private areas + trained operator first.
 Same stack as AmbuClear Drone Doctor (autonomous follow, depth tracking,
 offline-first, human-in-the-loop safety, simulation-first). Wedge is an
 India service-first shade drone for events/film/golf with safety cage and
-regional-language voice control — not a copy of the viral consumer gadget.
+regional-language voice control — not a generic consumer gadget.
 
 ## Maintainer
 Primary maintainer: @testingxbug-ai
