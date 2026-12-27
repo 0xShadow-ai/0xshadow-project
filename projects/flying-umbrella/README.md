@@ -1,8 +1,7 @@
 # Flying Umbrella — Startup Research
 
 Hands-free rain/sun shade that follows you. Inspired by the viral
-**I Build Stuff** flying umbrella (creator reported as John Xu / John Tse in
-coverage; Instagram @ibuildstuffyt). This project is **starting research only**:
+Public flying-umbrella drone demos. This project is **starting research only**, inspired by public demos, not affiliated with any creator:
 no hardware built yet, no product for sale, and no copying of anyone's design,
 code, or patented claims. See [RESEARCH.md](RESEARCH.md) for sources, patents,
 India rules, BOM, risks, and a 90-day MVP plan.

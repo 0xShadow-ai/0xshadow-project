@@ -7,8 +7,7 @@ Rules summary is not legal advice; check DGCA/eGCA before any flight.
 ## 1. What exists already
 
 ### I Build Stuff flying umbrella (the reel)
-- Creator: I Build Stuff channel, Instagram @ibuildstuffyt; coverage names
-  the maker inconsistently as John Xu or John Tse. Mechanical engineering
+- Inspiration: public flying-umbrella drone demos. Mechanical engineering
   background (MIT per Instagram bio).
 - 2024 v1: remote-controlled drone umbrella. Jan 2026 v2 "Flying Umbrella
   2.0": autonomous follow-me.
@@ -141,7 +140,7 @@ Prototype target: micro category, <2 kg all-up, canopy ~90–110 cm.
 ## Sources
 - Popular Science, I Build Stuff flying umbrella:
   https://www.popsci.com/diy/drone-umbrella/
-- Gadget Review, John Tse build details:
+- Gadget Review, flying umbrella build details:
   https://www.gadgetreview.com/canadian-engineer-builds-a-drone-powered-umbrella-that-follows-you-in-the-rain-it-actually-keeps-you-dry
 - iTechGuides, prototype status + name inconsistency:
   https://www.itechguides.com/hands-free-flying-umbrella-follows-you-in-the-rain-but-its-still-a-prototype/
