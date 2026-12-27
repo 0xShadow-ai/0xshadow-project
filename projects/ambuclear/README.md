@@ -86,3 +86,8 @@ welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Live demo, video, presentation
+- Live demo: https://demo-by-dox.vercel.app/
+- Video: https://drive.google.com/file/d/1XZoZtYX10VPKMdOT298oIQoyb7Nqi8gP/view
+- Presentation: https://docs.google.com/presentation/d/1_Qm3vZ3wfblVj_oxfrxv1rRDD7iXNVbr/edit?slide=id.p1
